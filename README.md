@@ -2,7 +2,7 @@
 
 ![项目封面](docs/assets/project-cover.png)
 
-[技能入口](SKILL.md) · [维护与检查](docs/MAINTENANCE.md) · [问题反馈](https://github.com/schrolemons/PPT-template/issues)
+[技能入口](SKILL.md) · [维护与检查](docs/MAINTENANCE.md) · [问题反馈](https://github.com/schrolemons/ACAD_humanlikePPT/issues)
 
 基于原始材料制作学术与技术演示的可复用技能。它把整份演示的结构规划、逐章目录、渐进导航与具体页面模块分开，保留来源、证据边界和讲稿说明。
 
@@ -17,7 +17,7 @@
 ## 开始使用
 
 ```sh
-git clone https://github.com/schrolemons/PPT-template.git acad-humanlike-ppt
+git clone https://github.com/schrolemons/ACAD_humanlikePPT.git acad-humanlike-ppt
 ```
 
 把`acad-humanlike-ppt`目录放入客户端的技能目录，例如`~/.codex/skills/`。在Codex中用`$acad-humanlike-ppt`调用，也可让助手直接读取[SKILL.md](SKILL.md)。此前安装faithful的用户可将新目录作为替换版本。

@@ -21,7 +21,7 @@ node --test scripts/validate_modules.test.mjs
 
 ## 反馈
 
-使用[Issues](https://github.com/schrolemons/PPT-template/issues)报告问题，提供使用环境、操作步骤和预期／实际结果。日志中的密钥、账号、聊天记录与个人配置应先移除。已有仓库规则和安全说明优先于个人账号的通用模板。
+使用[Issues](https://github.com/schrolemons/ACAD_humanlikePPT/issues)报告问题，提供使用环境、操作步骤和预期／实际结果。日志中的密钥、账号、聊天记录与个人配置应先移除。已有仓库规则和安全说明优先于个人账号的通用模板。
 
 ## 项目标识
 
