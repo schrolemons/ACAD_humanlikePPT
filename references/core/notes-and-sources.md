@@ -2,7 +2,7 @@
 
 ## Visible source footer
 
-- Put a precise, readable `Source: ...` footer on every content slide. Include the source file or work, author or organization when available, section or page, and link when applicable.
+- Put a precise, readable source footer such as `来源` or `Source: ...` on every content slide, using the selected theme. Include the source file or work, author or organization when available, section or page, and link when applicable.
 - Keep the footer attached to the content it supports and inside the template's source area. The cover may omit the footer when it contains no sourced claim.
 - Every visible claim, title, number, label, figure, table, example, and conclusion must be traceable through the footer and the slide's `source_refs`.
 

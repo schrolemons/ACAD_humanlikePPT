@@ -1,4 +1,4 @@
-# Source-Faithful学术汇报模板
+# ACAD_humanlikePPT
 
 ![项目封面](docs/assets/project-cover.png)
 
@@ -10,21 +10,21 @@
 
 ![演示模板预览](assets/preview.png)
 
-![论文版式库预览](assets/paper-layout-library-preview.png)
+![ACN复杂页面预览](assets/acn-complex-preview.png)
 
 上图来自仓库已有模板预览，用于查看版式；模块PPTX中的占位文字在正式汇报中需要替换成指定材料的内容。
 
 ## 开始使用
 
 ```sh
-git clone https://github.com/schrolemons/PPT-template.git
+git clone https://github.com/schrolemons/PPT-template.git acad-humanlike-ppt
 ```
 
-把完整仓库放入所用AI工具的技能目录，或直接让能够读取本地文件的助手读取[SKILL.md](SKILL.md)。本技能名为`artifact-template-source-faithful`；具体安装目录以客户端的技能机制为准。
+把`acad-humanlike-ppt`目录放入客户端的技能目录，例如`~/.codex/skills/`。在Codex中用`$acad-humanlike-ppt`调用，也可让助手直接读取[SKILL.md](SKILL.md)。此前安装faithful的用户可将新目录作为替换版本。
 
 可以这样提出任务：
 
-> 使用Source-Faithful学术汇报模板，根据我提供的论文和笔记制作中文演示。先核对材料顺序、章节结构和来源，再选择页面模块；不补编实验结果，并保留每页讲稿和来源。
+> 使用$acad-humanlike-ppt，根据我提供的论文和笔记制作中文演示。先核对材料顺序、章节结构和来源，再选择页面模块；不补编实验结果，并保留每页讲稿和来源。
 
 本仓库提供技能说明、模板、模块注册表和校验脚本；不是单独运行就能自动生成任意论文PPT的应用。具体演示仍需提供材料，并使用能够编辑与渲染PPTX的工具。
 
@@ -48,6 +48,7 @@ git clone https://github.com/schrolemons/PPT-template.git
 | `artifact-template.json` | 基础模板和预览文件位置 |
 | `module-registry.json` | 模块、变体、依赖与状态 |
 | `assets/modules/` | 独立模块PPTX模板 |
+| `assets/acn-layout-library.pptx` | 默认ACN版式库 |
 | `references/` | 核心约定与各模块说明 |
 | `scripts/validate_modules.mjs` | 注册表、路径和模板文件校验 |
 

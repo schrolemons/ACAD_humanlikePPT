@@ -17,7 +17,7 @@ node --test scripts/validate_modules.test.mjs
 
 ## 发布与下载
 
-在Actions手动运行“Skill package”，可下载当前提交的ZIP与SHA-256校验文件；这只是源文件快照，不会创建Release或新的版本号。下载后仍需按SKILL.md使用。
+在Actions手动运行“Skill package”，可下载当前提交的技能ZIP与SHA-256校验文件。解压得到`acad-humanlike-ppt`目录，安装方式见[项目说明](../README.md#开始使用)。
 
 ## 反馈
 

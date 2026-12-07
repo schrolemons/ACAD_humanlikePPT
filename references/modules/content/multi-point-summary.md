@@ -18,7 +18,7 @@
 
 ## 稳定字段顺序与结构连接
 
-可见字段顺序为：概括标题/范围 → 并列点或分组标题 → 每点的来源支持短句 → 必要的分组说明 → 可见来源行。点的呈现顺序遵循用户或来源顺序。`source_refs` 汇总且能追溯到每点；`chapter_id`、`section_id`、`subsection_label`、`narrative_role`、`navigation_state` 连接结构映射；最终 `page_span` 回传用于目录、导航、页脚同步。
+可见字段顺序为：概括标题或范围 → 并列点及必要的分组 → 可见来源行。每个要点可由一句具体表述独立承担。要点标题需要解释时再加来源支持的短句，分组关系也可由对齐或留白表达。要点按用户或来源顺序呈现。`source_refs`能追溯到每点。`chapter_id`、`section_id`、`subsection_label`、`narrative_role`和`navigation_state`连接结构映射。最终`page_span`回传用于同步目录、导航和页脚。
 
 ## 支持变体
 

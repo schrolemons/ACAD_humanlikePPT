@@ -11,12 +11,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Archive the selected commit
         run: |
-          git archive --format=zip --prefix=skill/ --output=skill.zip HEAD
-          sha256sum skill.zip > skill.zip.sha256
+          git archive --format=zip --prefix=acad-humanlike-ppt/ --output=acad-humanlike-ppt.zip HEAD
+          sha256sum acad-humanlike-ppt.zip > acad-humanlike-ppt.zip.sha256
       - uses: actions/upload-artifact@v4
         with:
-          name: skill-${{ github.sha }}
+          name: acad-humanlike-ppt-${{ github.sha }}
           path: |
-            skill.zip
-            skill.zip.sha256
+            acad-humanlike-ppt.zip
+            acad-humanlike-ppt.zip.sha256
           retention-days: 14

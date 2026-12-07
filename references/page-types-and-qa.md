@@ -44,7 +44,7 @@ These archetypes are reusable seeds, not an exhaustive page catalog. Choose the 
 - Split training and inference when each is a meaningful sequence. State what is learned or updated during training and what remains at runtime during inference.
 - Use a table when shared fields make comparison faster than prose. Keep meaningful row and column labels visible.
 - Use the image-led layout only when a real image, figure, screenshot, or chart is available and relevant.
-- Place a concise, source-faithful one-sentence explanation near the visual entry point of a major study or method page; use the remaining hierarchy for problem, approach, roles or components, workflow, and meaning.
+- Introduce a major study or method with one source-faithful sentence in the headline or the first body field. Use the rest of the content area for the problem, approach, workflow, and meaning relevant to that page.
 - Use semantic route names instead of `方式一/二/三` or unexplained codes. A navigation label must tell the audience what function, mechanism, or topic the page belongs to.
 - For sibling paper introductions, use the same paper-overview family: prominent paper name, large legible source figure, one-sentence summary, and stable comparable fields. Follow with consistently styled workflow pages instead of redesigning each paper independently.
 - Do not insert a static component chain between a paper overview and its workflow. If a component-level page is necessary, state the causal question it answers and explain how each interface changes the signal. Otherwise replace it with an ordered workflow or stage-participation matrix.

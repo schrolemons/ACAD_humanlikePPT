@@ -32,7 +32,7 @@ These fields locate and connect a module instance. They do not authorize a struc
 The independent PPTX assets have two states that must not be confused:
 
 1. **Library state.** Replaceable visible text uses semantic guidance labels only, for example `章节标题`, `小节标题`, `分组标题`, `要点标题`, `要点说明`, `输入`, `步骤标题`, `步骤说明`, `处理`, `输出`, `结论`, `证据说明`, `证据边界`, and `来源页码`. Do not embed a concrete paper name, model name, result, robot, experiment, or claim in a replaceable slot. Do not expose production instructions such as “请替换”“空间不足时拆页” on the slide.
-2. **Report state.** Every guidance label is replaced by readable, source-faithful language from the current task's designated documents. Preserve the source sentence's causal, procedural, conditional, and role relationships; the generic labels define fields, not the final level of detail.
+2. **Report state.** Replace guidance labels in retained fields with readable, source-faithful language from the current task's designated documents. A template slot does not make a subtitle, aside, bottom summary, or caption mandatory. Remove unused optional fields with their boxes and reflow the existing content area. Preserve required fields, their semantic order, and the source's causal, procedural, conditional, and role relationships. This is an adaptation of a module instance inside the report. A new reusable layout still follows the candidate extension gate.
 
 Layout examples may retain non-textual geometry needed to demonstrate image scale, table structure, or flow direction. Any retained example image must be clearly treated as an image-position example and must not leak its claims into the report. If the image itself would mislead the user about the expected source, use a neutral figure frame labeled `来源原图` instead.
 
@@ -55,7 +55,7 @@ Unmatched requirement → load default Presentations → create isolated candida
 Before creating the isolated candidate, hash `module-registry.json` and every existing file under `assets/modules/`. Run the same collection again after candidate creation and require an exact match before asking for approval. Candidate files stay in the task workspace.
 
 ```powershell
-$skillRoot = 'C:\Users\24329\.codex\skills\artifact-template-source-faithful'
+$skillRoot = Join-Path $HOME '.codex/skills/acad-humanlike-ppt'
 $candidateRoot = 'C:\path\to\current-task-workspace\candidate-layout'
 $null = New-Item -ItemType Directory -Force -LiteralPath $candidateRoot
 $baselinePath = Join-Path $candidateRoot 'formal-library-pre.sha256.json'

@@ -23,7 +23,7 @@ Use this checklist to translate presentation feedback into task-independent rule
 - Keep enough of the source's explanatory wording to reconstruct what the work did. Do not reduce causal or procedural sentences to disconnected nouns, abbreviations, plus signs, or slogans.
 - When extra space becomes available after a split or redesign, revisit any earlier compression and restore the source document's readable sentence structure, causal transitions, qualifications, and method names.
 - Do not add a limitation, key judgment, comparison, evidence label, or evaluative conclusion merely because a template contains a slot for it. Include it only when the user requested it or it is necessary to preserve the source's argument.
-- Treat `一句话概括` as the orientation layer, not the entire explanation. Follow it with the source-supported problem, implementation, workflow, meaning, or boundary appropriate to the requested depth.
+- Use `一句话概括` for the first introduction of a major work or method. The title may carry the summary. Expand the source-supported problem, implementation, workflow, meaning, or boundary across the pages that need them.
 - Never make the deck intentionally skeletal to save time, tokens, compute, or slide count. Manage complexity by producing and reviewing one chapter at a time.
 
 ## 3. Visual hierarchy and grouping

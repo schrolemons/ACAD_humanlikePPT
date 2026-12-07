@@ -18,7 +18,7 @@
 
 ## 稳定字段顺序与结构连接
 
-所有变体保持：结论标题 → 明确结论 → 来源支持的解释 → 证据/依据 → 适用条件或证据边界 → 可见来源行。`source_refs` 同时覆盖可见结论与 Notes；`chapter_id`、`section_id`、`subsection_label`、`narrative_role`、`navigation_state` 连接结构映射；完成排版后将最终 `page_span` 回写。
+所有变体先明确结论，再呈现解释、证据和影响理解的适用条件，最后保留可见来源行。结论已写入标题时，正文直接呈现解释和证据。必要边界靠近对应数据或结论，省去重复小结。`source_refs`同时覆盖可见结论与备注。`chapter_id`、`section_id`、`subsection_label`、`narrative_role`、`navigation_state`连接结构映射。排版完成后回写最终`page_span`。
 
 ## 支持变体
 
@@ -26,7 +26,7 @@
 
 - `three-dimension-synthesis`：用于来源明确支持的三个并列综合维度。三个维度保持同等视觉权重；每个维度按结论、解释、证据简述组织，不能让一项仅剩标签。
 - `conclusion-and-evidence`：用于一项中心结论及其最直接的解释和多条证据。可见区清晰分层，不把证据条目写成新的结论。
-- `comparison-table`：用于比较本身支撑结论时。比较维度统一、每个单元均有来源，表格下方或相邻区域单列出比较所支持的结论与边界。
+- `comparison-table`用于比较本身支撑结论时。比较维度统一，每个单元均有来源。结论可写在标题，比较成立的必要条件可放在表头、相关行或相邻注释中。
 - `evidence-boundary`：用于说明已知结论、不足以支持的推断、适用范围或条件差异。边界不是虚弱结论的装饰，而应指向确切来源限制。
 
 ## 拆页条件

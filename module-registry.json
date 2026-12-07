@@ -77,7 +77,7 @@
       "class": "content",
       "instruction": "references/modules/content/front-and-ending.md",
       "template": "assets/modules/front-and-ending.pptx",
-      "variants": ["cover", "whole-report-positioning", "chapter-transition-end", "final-synthesis-end"],
+      "variants": ["cover", "whole-report-positioning", "chapter-transition-end", "final-synthesis-end", "final-synthesis-evidence"],
       "dependencies": ["core-contract"],
       "status": "active"
     },
